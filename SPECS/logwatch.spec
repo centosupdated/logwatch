@@ -1,7 +1,7 @@
 Summary: A log file analysis program
 Name: logwatch
 Version: 7.4.0
-Release: 27.20130522svn140%{?dist}
+Release: 28.20130522svn140%{?dist}
 License: MIT
 Group: Applications/System
 URL: http://www.logwatch.org/
@@ -147,6 +147,9 @@ echo "# Configuration overrides for specific logfiles/services may be placed her
 %{_mandir}/man*/*
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 7.4.0-28.20130522svn140
+- Mass rebuild 2013-12-27
+
 * Mon Jul  1 2013 Jan Synáček <jsynacek@redhat.com> - 7.4.0-27.20130522svn140
 - Remove unused patch
 
